@@ -1,0 +1,10 @@
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (1, 'Laptop', 2500.00, 10);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (2, 'Mouse', 50.00, 100);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (3, 'Teclado', 80.00, 50);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (4, 'Monitor', 600.00, 25);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (5, 'Impresora', 700.00, 15);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (6, 'Tablet', 1200.00, 30);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (7, 'Smartphone', 1800.00, 40);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (8, 'Auriculares', 150.00, 70);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (9, 'Cámara', 2000.00, 12);
+INSERT INTO PRODUCTO (id, nombre, precio, stock) VALUES (10, 'Disco Duro', 300.00, 60);
